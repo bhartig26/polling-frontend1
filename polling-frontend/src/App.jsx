@@ -84,6 +84,7 @@ import AddPoll from "./components/AddPoll";
 import { polls as initialPolls } from "./data/mockData";
 import "./styles/styles.css";
 
+
 function App() {
   const [polls, setPolls] = useState(initialPolls);
   const [selectedPoll, setSelectedPoll] = useState(null);
